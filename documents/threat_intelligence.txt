@@ -1,0 +1,16 @@
+THREAT INTELLIGENCE REPORT
+
+Purpose:
+Provide information about cybersecurity threats and indicators of potentially malicious activity.
+
+Threat Indicators:
+Common indicators of compromise include suspicious IP addresses, unusual authentication activity, unexpected network connections, malicious file hashes, and unauthorized system changes.
+
+Credential Attacks:
+Attackers may attempt to gain unauthorized access through stolen credentials, password spraying, phishing, or brute-force attempts.
+
+Network Threats:
+Unusual outbound traffic, unexpected connections to unfamiliar domains, and abnormal network communication patterns may indicate malicious activity.
+
+Analyst Guidance:
+Security analysts should correlate threat indicators with internal system logs and other trusted intelligence sources before determining whether activity is malicious.

@@ -1,0 +1,17 @@
+INCIDENT RESPONSE POLICY
+
+Purpose:
+Establish procedures for identifying, investigating, and responding to cybersecurity incidents.
+
+Incident Identification:
+Security analysts should investigate unusual login activity, unauthorized access attempts, suspicious network connections, and unexpected changes to system configurations.
+
+Investigation:
+Analysts should review relevant system logs, identify affected assets, document suspicious activity, and determine the potential scope of an incident.
+
+Response:
+Confirmed security incidents should be escalated to the appropriate security team. Affected systems may require containment, remediation, and recovery procedures.
+
+Documentation:
+All investigations should include timestamps, affected systems, relevant indicators, and actions taken.
+TEST MODIFICATION: This document has been altered for an integrity validation experiment.
